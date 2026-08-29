@@ -35,8 +35,4 @@
 <p align="center">
   <img alt="wmashr social visual" src="https://www.gitskins.com/api/section/social?username=wmashr&amp;theme=aurora&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F90347923%3Fu%3D07e7038211378c6f4c2c82e00dae19db45cb92bd%26v%3D4">
 </p>
-<hr>
-<p align="center">
-  <sub>Maleesha Rashmina · every panel is a single <code>&lt;img&gt;</code> of live GitHub data ·
-  built with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
-</p></article>
+<hr></article>
