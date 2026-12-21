@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://wmash.dev"><img src="https://img.shields.io/badge/Portfolio-wmash.dev-ff5212?style=for-the-badge&logo=vercel&logoColor=white" alt="wmash.dev" /></a>
-  <a href="https://wmashr.github.io/alfocus-study-guard/"><img src="https://img.shields.io/badge/Latest_App-LockIn-15171c?style=for-the-badge" alt="LockIn" /></a>
+  <a href="https://wmashr.github.io/lockin/"><img src="https://img.shields.io/badge/Latest_App-LockIn-15171c?style=for-the-badge" alt="LockIn" /></a>
   <a href="https://x.com/_WMaleesha"><img src="https://img.shields.io/badge/X-@__WMaleesha-111318?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
 </p>
 
@@ -26,7 +26,7 @@ I like working at the intersection of **fast, practical systems** and **clean, e
 
 | Project | Stack | What It Does | Links |
 | :--- | :--- | :--- | :--- |
-| **[LockIn](https://github.com/wmashr/alfocus-study-guard)** | `Rust` `Win32 / DWM` `Alpine.js` `Chrome MV3` | Lightweight Windows & Chrome focus blocker for GCE A/L students with native Windows Acrylic blur overlays, reboot-safe service watchdog, live app search, A/L YouTube filter + optional Gemini AI review, and a Light/Dark bento dashboard. | [Website](https://wmashr.github.io/alfocus-study-guard/) · [Download](https://github.com/wmashr/alfocus-study-guard/releases/latest) |
+| **[LockIn](https://github.com/wmashr/lockin)** | `Rust` `Win32 / DWM` `Alpine.js` `Chrome MV3` | Lightweight Windows & Chrome focus blocker for GCE A/L students with native Windows Acrylic blur overlays, reboot-safe service watchdog, live app search, A/L YouTube filter + optional Gemini AI review, and a Light/Dark bento dashboard. | [Website](https://wmashr.github.io/lockin/) · [Download](https://github.com/wmashr/lockin/releases/latest) |
 | **[Lunar Landing Site Navigator](https://github.com/wmashr/Atlas00NSAC)** | `TypeScript` `Three.js` `React Three Fiber` | **2026 NASA Space Apps Challenge Submission** — Interactive 3D lunar landing site simulator for Artemis III South Pole exploration with procedural crater terrain, steerable Earth-tracking lander antenna, optical libration, and real-time Sun/Earth line-of-sight analysis. | [Repository](https://github.com/wmashr/Atlas00NSAC) |
 | **[Silverwing Airport Management System](https://github.com/wmashr/SilverwingAirportManagementSystem)** | `C#` `WinForms` `SQL` | Collaborative desktop airport operations system covering flight management, passenger management, and emergency management workflows. | [Repository](https://github.com/wmashr/SilverwingAirportManagementSystem) |
 | **[Cybernetics](https://github.com/wmashr/cybernetics)** | `HTML` `CSS` `JavaScript` | Interactive web platform with custom dashboard, login, and event portal interfaces deployed on Vercel. | [Live Demo](https://cybernetics-theta.vercel.app) · [Repository](https://github.com/wmashr/cybernetics) |

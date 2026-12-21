@@ -68,21 +68,12 @@
   <!-- Stack Summary Line -->
   <text x="64" y="246" font-family="Segoe UI, system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#94a3b8" letter-spacing="0.4">Rust  ·  C# / WinForms  ·  TypeScript  ·  Three.js  ·  SQL  ·  Blender  ·  wmash.dev</text>
 
-  <!-- Right Minimalist Geometric Emblem (subtle signature arch + nodes) -->
+  <!-- Right Minimalist Geometric "M" Monogram Emblem (Maleesha / Mash) -->
   <g transform="translate(955, 58)">
     <rect x="0" y="0" width="180" height="180" rx="44" fill="#171b26" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1.5"/>
-    <path d="M 90 36
-             C 114 36, 128 57, 138 92
-             C 145 117, 149 135, 154 148
-             C 156 154, 150 160, 143 157
-             C 127 151, 117 133, 109 114
-             C 103 100, 97 92, 90 92
-             C 83 92, 77 100, 71 114
-             C 63 133, 53 151, 37 157
-             C 30 160, 24 154, 26 148
-             C 31 135, 35 117, 42 92
-             C 52 57, 66 36, 90 36 Z"
-          fill="url(#orbGrad)"/>
-    <circle cx="90" cy="134" r="10" fill="#ffffff"/>
+    <!-- Sharp Original Geometric M Monogram -->
+    <path d="M 40 134 V 48 C 40 42, 47 39, 52 43 L 90 79 L 128 43 C 133 39, 140 42, 140 48 V 134"
+          fill="none" stroke="url(#orbGrad)" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="90" cy="126" r="10" fill="#ffffff"/>
   </g>
 </svg>
